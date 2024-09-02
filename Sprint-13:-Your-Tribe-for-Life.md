@@ -1,5 +1,4 @@
 # Week 1
-## Maandag 2 september
 **Leervragen:**
 1. Hoe zet je een project op met frameworks?
 1. Wat is svelte(kit) en hoe kan ik het gebruiken?
