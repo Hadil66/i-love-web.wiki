@@ -1,4 +1,3 @@
-# Sprint 13
 ## Week 1
 ### Maandag 2 september
 **Leervragen:**
